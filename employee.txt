@@ -1,0 +1,4 @@
+Employee Name: Priyanshi 
+Employee ID: EMP101
+Department: Human Resources
+Salary: Rs. 30000
